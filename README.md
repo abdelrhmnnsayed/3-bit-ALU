@@ -58,7 +58,3 @@ The project was built from the ground up, involving hands-on circuit assembly, w
 **CMPS118 — Logic Design**
 
 This project demonstrates digital logic design, arithmetic circuit implementation, status-flag handling, and integration of hardware inputs and visual outputs.
-
-## Contributors
-
-- [Abdel Rahman Sayed (@abdelrhmnnsayed)](https://github.com/abdelrhmnnsayed) — project development, hardware implementation, testing, and repository documentation.
