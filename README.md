@@ -39,6 +39,17 @@ The circuit was assembled and tested using:
 
 The project was built from the ground up, involving hands-on circuit assembly, wiring, and testing.
 
+## Logisim Circuit Files
+
+The editable Logisim circuit files are available in the [`schematics/` folder](schematics/):
+
+- [Full Integrated Circuit](schematics/ALU%20-%20Full%20Integrated%20Circuit.circ)
+- [Addition and Subtraction](schematics/ADD%26SUB.circ)
+- [Multiplication](schematics/Multipliction.circ)
+- [Remainder](schematics/Remainder.circ)
+
+Open these `.circ` files with Logisim Evolution or a compatible Logisim version.
+
 ## Project Photos
 
 ### Physical Hardware
